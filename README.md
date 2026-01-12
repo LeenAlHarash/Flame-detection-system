@@ -19,7 +19,7 @@ The source code is written in French.
 
 ## Demo
 ### No flame detected
-<img src="image.png" width="300"/>
+<img src="Images/NoFlamme.png" width="300"/>
 
 ### Flame detected
-<img src="image-1.png" width="300"/>
+<img src="Images/Flamme.png" width="300"/>
