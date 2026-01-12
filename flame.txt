@@ -1,0 +1,6 @@
+2025-11-06 16:34:55 - Aucune flamme détectée.
+2025-11-06 16:34:56 - Aucune flamme détectée.
+2025-11-06 16:34:57 - Aucune flamme détectée.
+2025-11-06 16:34:58 - Flamme détectée !
+2025-11-06 16:35:01 - Aucune flamme détectée.
+2025-11-06 16:35:02 - Aucune flamme détectée.
